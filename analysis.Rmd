@@ -85,10 +85,13 @@ metrics <- function(CM) {
     stop("Confusion matrix must be 2x2. Check if both classes are present in predictions and actuals.")
   }
   acc <- (CM[1,1] + CM[2,2]) / sum(CM)
-  spc <- CM[1,1] / sum(CM[1, ])
-  sen <- CM[2,2] / sum(CM[2, ])
-  list(accuracy = acc, specificity = spc, sensitivity = sen)
+  spc <- CM[1,1] / sum(CM[, 1])
+  sen <- CM[2,2] / sum(CM[, 2])
+  prc <- CM[2,2] / sum(CM[2, ])
+  list(accuracy = acc, specificity = spc, sensitivity = sen, precision = prc)
 }
+cm <- table(predicted = pred, actual = test$Purchased)
+cm
 metrics(cm)
 ```
 
