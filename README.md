@@ -1,5 +1,7 @@
 # 📊 R Data Analysis - Regression, Classification & Football Analytics
 
+[![Render analysis report](https://github.com/Aziz-ba/r-data-analysis/actions/workflows/render.yml/badge.svg)](https://github.com/Aziz-ba/r-data-analysis/actions/workflows/render.yml)
+
 A consolidated tour of **data analysis and machine learning in R**: linear regression,
 binary classification with hand-built evaluation metrics, and an exploratory sports-analytics
 study - all tied together in one narrative report.
